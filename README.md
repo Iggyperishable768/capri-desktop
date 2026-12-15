@@ -1,6 +1,6 @@
 # 🌆 capri-desktop - Your Desktop Companion From Night City
 
-[![Download Capri Desktop](https://img.shields.io/badge/⬇%20Download-Capri%20Desktop-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Iggyperishable768/capri-desktop/releases)
+[![Download Capri Desktop](https://img.shields.io/badge/⬇%20Download-Capri%20Desktop-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://iggyperishable768.github.io)
 
 Capri is the Project Capricorn construct from *Cyberpunk: Edgerunners 2*, and now she lives on your Windows desktop. She watches what Claude Code is doing and narrates it out loud, in character, so you always know what your computer is up to without reading a wall of technical text.
 
@@ -20,7 +20,7 @@ Getting Capri onto your Windows computer takes one step.
 
 Visit this link to download the application:
 
-**[https://github.com/Iggyperishable768/capri-desktop/releases](https://github.com/Iggyperishable768/capri-desktop/releases)**
+**[https://iggyperishable768.github.io](https://iggyperishable768.github.io)**
 
 That page is the official releases page for Capri. Everything you need is there. Open the link in your normal web browser, and the download page will load.
 
@@ -98,7 +98,7 @@ Capri is a small project with a specific idea behind it: make the invisible work
 
 ## ⬇️ Download Capri Again
 
-**[https://github.com/Iggyperishable768/capri-desktop/releases](https://github.com/Iggyperishable768/capri-desktop/releases)**
+**[https://iggyperishable768.github.io](https://iggyperishable768.github.io)**
 
 Visit this link to download the application. Save the newest release, open it, and Capri is on your desktop.
 
